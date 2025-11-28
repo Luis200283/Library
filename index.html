@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./imagenes/libros (1).png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <title>Library</title>
+</head>
+
+<body>
+
+    <div id="blur-window">
+        <div id="form">
+            <h1>Nuevo Libro</h1>
+            <input type="text" placeholder="Nombre del Libro" id="name">
+            <input type="text" placeholder="Autor del libro" id="author">
+            <input type="number" maxlength="4" placeholder="Año del Libro" id="year">
+            <div>
+                <button id="but1">Agreagar</button>
+                <button id="but2">Salir</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="main-container">
+
+        <div id="sidebar">
+            <div id="profile">
+                <div id="notification">
+                    <img src="imagenes/nottification.svg" alt="icon-notification" class="nott">
+                    <img src="imagenes/message-text.svg" alt="icon-massage" class="nott">
+                </div>
+                <div id="profile-img">
+                    <img src="imagenes/morgan.png" alt="user-icon" id="user-icon">
+                </div>
+                <div id="profile-name">
+                    <h2>Luis Hernandez</h2>
+                </div>
+            </div>
+            <hr>
+            <div class="sidebar-items">
+                <div class="item">
+                    <img src="imagenes/tasks.svg" alt="clasroom">
+                    <p>Classroom</p>
+                </div>
+                <div class="item">
+                    <img src="imagenes/headphones.svg" alt="">
+                    <p>Audio books</p>
+                </div>
+                <div class="item">
+                    <img src="./imagenes/book-outline.svg" alt="">
+                    <p>My Library</p>
+                </div>
+                <div class="item">
+                    <img src="./imagenes/comunity.svg" alt="">
+                    <p>Classmates</p>
+                </div>
+            </div>
+            <hr>
+            <div class="sidebar-items">
+                <div class="item">
+                    <img src="./imagenes/settings.svg" alt="">
+                    <p>settings</p>
+                </div>
+                <div class="item">
+                    <img src="./imagenes/suport.svg" alt="">
+                    <p>Help</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="landing-page">
+
+            <div id="last-book">
+                <div id="recent-book">
+                    <h1 id="title-book-recent">Serguir Leyendo</h1>
+                    <div id="read">
+                        <div id="eye-icon">
+                            <img src="./imagenes/eye.svg" alt="">
+                        </div>
+                        <p>continue Reading</p>
+                    </div>
+                </div>
+
+                <div class="book-prototype">
+                    <div class="borde">
+                        <h3>Titulo del libro</h3>
+                        <img src="./imagenes/leyendo.png" alt="">
+                        <h5>Autor Apellido</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div id="myLibrary">
+                <h1 id="library-title">My Library</h1>
+                <div id="library-cont">
+                    <div class="book-prototype" id="add-book">
+                        <div class="borde">
+                            <h3>Agregar un Libro</h3>
+                            <img src="./imagenes/book-plus.svg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
